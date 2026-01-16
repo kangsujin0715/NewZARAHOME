@@ -1,0 +1,38 @@
+.custom-prev-button, .custom-next-button {
+  width: 44px;
+  height: 44px;
+  box-sizing: border-box;
+  cursor: pointer;
+  z-index: 9;
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  outline: none;
+}
+
+.custom-prev-button {
+  left: 20px;
+  border: 1px solid rgba(0,0,0,0.8);
+  background: rgba(0,0,0,0.3) url('/images/icons/b-prev.svg') center no-repeat;
+  background-size: 44px;
+  transition: all 0.3s ease-in-out;
+}
+
+.custom-next-button {
+  right: 20px;
+  border: 1px solid rgba(0,0,0,0.8);
+  background: rgba(0,0,0,0.3) url('/images/icons/b-next.svg') center no-repeat;
+  background-size: 44px;
+  transition: all 0.3s ease-in-out;
+}
+
+
+.custom-prev-button:hover {
+  border: 1px solid rgba(255,255,255,0.7);
+  background: rgba(0,0,0,0.4) url('/images/icons/w-prev.svg') center no-repeat;
+}
+
+.custom-next-button:hover {
+  border: 1px solid rgba(255,255,255,0.7);
+  background: rgba(0,0,0,0.4) url('/images/icons/w-next.svg') center no-repeat;
+}
